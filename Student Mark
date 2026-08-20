@@ -1,0 +1,17 @@
+name = input("Enter student name: ")
+mark1 = int(input("Enter Tamil mark: "))
+mark2 = int(input("Enter English mark: "))
+mark3 = int(input("Enter Computer mark: "))
+
+total = mark1 + mark2 + mark3
+average = total / 3
+
+print("\n--- Student Result ---")
+print("Name:", name)
+print("Total:", total)
+print("Average:", round(average, 2))
+
+if average >= 35:
+    print("Result: PASS")
+else:
+    print("Result: FAIL")
